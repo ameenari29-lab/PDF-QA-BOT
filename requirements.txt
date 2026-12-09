@@ -1,0 +1,7 @@
+
+google-genai
+pinecone
+streamlit
+pypdf
+python-dotenv
+
